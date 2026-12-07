@@ -1,0 +1,9 @@
+/* SmartStudy AI — global stylesheet entry.
+   Styles are split by concern; order matters (base resets first, responsive last). */
+@import './styles/base.css';
+@import './styles/layout.css';
+@import './styles/dashboard.css';
+@import './styles/pages.css';
+@import './styles/pages-app.css';
+@import './styles/login.css';
+@import './styles/responsive.css';
