@@ -1,0 +1,22 @@
+{
+  "name": "student-master-planner",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Student Master Planner – SmartStudy AI. A modern student dashboard with timetable, tasks, an AI study planner, Pomodoro focus timer, exam countdowns, reminders and analytics.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
